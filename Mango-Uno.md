@@ -37,7 +37,7 @@ Mango Uno特点如下
 
 
 
-![Mango-Uno](./image./mango-uno.jpg)
+![Mango-Uno](./image/mango-uno.jpg)
 
 ## 产品使用
 
